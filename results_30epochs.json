@@ -1,0 +1,10 @@
+{
+    "experiment": "Vision Transformer - 30 Epochs",
+    "epochs": 30,
+    "best_validation_accuracy": 0.8689024390243902,
+    "final_train_accuracy": 0.9228758169934641,
+    "final_validation_accuracy": 0.8662891986062717,
+    "final_train_loss": 0.21761242350916457,
+    "final_validation_loss": 0.40329918852043484,
+    "number_of_parameters": 1981835
+}
